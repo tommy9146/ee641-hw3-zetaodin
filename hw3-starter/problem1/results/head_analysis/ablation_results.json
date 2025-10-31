@@ -1,0 +1,139 @@
+{
+  "baseline_acc": 1.0,
+  "modules": {
+    "encoder_layers.0.self_attn": {
+      "num_heads": 4,
+      "acc_drop_per_head": [
+        0.0014999999999999458,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "most_important_head": 0,
+      "max_drop": 0.0014999999999999458
+    },
+    "encoder_layers.1.self_attn": {
+      "num_heads": 4,
+      "acc_drop_per_head": [
+        0.0004999999999999449,
+        0.11150000000000004,
+        0.0044999999999999485,
+        0.0
+      ],
+      "most_important_head": 1,
+      "max_drop": 0.11150000000000004
+    },
+    "decoder_layers.0.self_attn": {
+      "num_heads": 4,
+      "acc_drop_per_head": [
+        0.0004999999999999449,
+        0.0,
+        0.0044999999999999485,
+        0.018000000000000016
+      ],
+      "most_important_head": 3,
+      "max_drop": 0.018000000000000016
+    },
+    "decoder_layers.0.cross_attn": {
+      "num_heads": 4,
+      "acc_drop_per_head": [
+        0.03200000000000003,
+        0.0,
+        0.0004999999999999449,
+        0.0
+      ],
+      "most_important_head": 0,
+      "max_drop": 0.03200000000000003
+    },
+    "decoder_layers.1.self_attn": {
+      "num_heads": 4,
+      "acc_drop_per_head": [
+        0.243,
+        0.7264999999999999,
+        0.0,
+        0.07950000000000002
+      ],
+      "most_important_head": 1,
+      "max_drop": 0.7264999999999999
+    },
+    "decoder_layers.1.cross_attn": {
+      "num_heads": 4,
+      "acc_drop_per_head": [
+        0.0,
+        0.0,
+        0.48250000000000004,
+        0.0
+      ],
+      "most_important_head": 2,
+      "max_drop": 0.48250000000000004
+    }
+  },
+  "pruning_suggestion": {
+    "encoder_layers.0.self_attn": {
+      "threshold": 0.01,
+      "num_prunable": 4,
+      "ratio_prunable": 1.0,
+      "prunable_mask": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "encoder_layers.1.self_attn": {
+      "threshold": 0.01,
+      "num_prunable": 3,
+      "ratio_prunable": 0.75,
+      "prunable_mask": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "decoder_layers.0.self_attn": {
+      "threshold": 0.01,
+      "num_prunable": 3,
+      "ratio_prunable": 0.75,
+      "prunable_mask": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "decoder_layers.0.cross_attn": {
+      "threshold": 0.01,
+      "num_prunable": 3,
+      "ratio_prunable": 0.75,
+      "prunable_mask": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "decoder_layers.1.self_attn": {
+      "threshold": 0.01,
+      "num_prunable": 1,
+      "ratio_prunable": 0.25,
+      "prunable_mask": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "decoder_layers.1.cross_attn": {
+      "threshold": 0.01,
+      "num_prunable": 3,
+      "ratio_prunable": 0.75,
+      "prunable_mask": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  }
+}
